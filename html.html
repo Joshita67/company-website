@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeta AI Labs - Pioneering AI Solutions</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <style>
+        /* Custom styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a; /* A very dark gray for a modern tech feel */
+            color: #e5e7eb; /* Light gray for text */
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .accent-gold {
+            color: #d4af37; /* A gold/bronze color to match the logo */
+        }
+        .bg-accent-gold {
+            background-color: #d4af37;
+        }
+        .border-accent-gold {
+            border-color: #d4af37;
+        }
+        .section-gradient {
+            background: radial-gradient(circle at top, rgba(212, 175, 55, 0.05), transparent 40%);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header id="header" class="glass-effect fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#home" class="flex items-center space-x-2">
+                <img src="http://googleusercontent.com/file_content/0" alt="Zeta AI Labs Logo" class="h-10 md:h-12" onerror="this.onerror=null;this.src='https://placehold.co/150x50/0a0a0a/d4af37?text=Zeta+AI+Labs';">
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="text-gray-300 hover:accent-gold transition-colors duration-300">Home</a>
+                <a href="#about" class="text-gray-300 hover:accent-gold transition-colors duration-300">About</a>
+                <a href="#services" class="text-gray-300 hover:accent-gold transition-colors duration-300">Services</a>
+                <a href="#projects" class="text-gray-300 hover:accent-gold transition-colors duration-300">Projects</a>
+                <a href="#contact" class="text-gray-300 hover:accent-gold transition-colors duration-300">Contact</a>
+            </nav>
+            
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-gray-300 focus:outline-none">
+                    <i data-feather="menu" class="h-6 w-6"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#home" class="block py-2 text-gray-300 hover:accent-gold">Home</a>
+            <a href="#about" class="block py-2 text-gray-300 hover:accent-gold">About</a>
+            <a href="#services" class="block py-2 text-gray-300 hover:accent-gold">Services</a>
+            <a href="#projects" class="block py-2 text-gray-300 hover:accent-gold">Projects</a>
+            <a href="#contact" class="block py-2 text-gray-300 hover:accent-gold">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="min-h-screen flex items-center pt-24 md:pt-0 section-gradient">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight mb-4">
+                    Pioneering AI Solutions for a <span class="accent-gold">Smarter Future</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-400 max-w-3xl mx-auto mb-8">
+                    Zeta AI Labs transforms businesses by leveraging cutting-edge artificial intelligence to solve complex challenges and drive innovation across all domains.
+                </p>
+                <a href="#contact" class="bg-accent-gold text-gray-900 font-bold py-3 px-8 rounded-full hover:bg-opacity-90 transition-all duration-300 text-lg">
+                    Start a Project
+                </a>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-20 md:py-32">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">About <span class="accent-gold">Zeta AI Labs</span></h2>
+                        <p class="text-gray-400 mb-4">
+                            We are a dynamic team of AI specialists, data scientists, and engineers passionate about building intelligent systems that deliver tangible results. Our expertise spans across multiple industries, allowing us to create bespoke AI solutions that are perfectly aligned with our clients' unique goals.
+                        </p>
+                        <p class="text-gray-400 mb-6">
+                            Our mission is to democratize artificial intelligence, making its power accessible to businesses of all sizes. From startups to enterprise-level corporations, we serve as a dedicated partner in your journey towards digital transformation and intelligent automation.
+                        </p>
+                        <a href="#services" class="border-2 border-accent-gold accent-gold font-semibold py-2 px-6 rounded-lg hover:bg-accent-gold hover:text-gray-900 transition-colors duration-300">
+                            Our Expertise
+                        </a>
+                    </div>
+                    <div class="p-4 rounded-lg">
+                        <img src="https://placehold.co/600x400/111111/333333?text=AI+Innovation" alt="AI Innovation concept" class="rounded-lg shadow-2xl w-full h-auto">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20 md:py-32 bg-black bg-opacity-20 section-gradient">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white">Our AI Services</h2>
+                    <p class="text-gray-400 mt-2 max-w-2xl mx-auto">We offer a comprehensive suite of AI services to meet your business needs.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Service Card 1 -->
+                    <div class="glass-effect p-8 rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="inline-block p-4 bg-accent-gold bg-opacity-10 rounded-full mb-4">
+                            <i data-feather="cpu" class="h-8 w-8 accent-gold"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-white">Machine Learning Models</h3>
+                        <p class="text-gray-400">Custom-built predictive models to forecast trends, automate decisions, and enhance operational efficiency.</p>
+                    </div>
+                    <!-- Service Card 2 -->
+                    <div class="glass-effect p-8 rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="inline-block p-4 bg-accent-gold bg-opacity-10 rounded-full mb-4">
+                            <i data-feather="bar-chart-2" class="h-8 w-8 accent-gold"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-white">Data Analytics & Insights</h3>
+                        <p class="text-gray-400">Unlock the potential of your data with advanced analytics, visualization, and actionable insights.</p>
+                    </div>
+                    <!-- Service Card 3 -->
+                    <div class="glass-effect p-8 rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="inline-block p-4 bg-accent-gold bg-opacity-10 rounded-full mb-4">
+                            <i data-feather="message-square" class="h-8 w-8 accent-gold"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-white">Natural Language Processing</h3>
+                        <p class="text-gray-400">Develop intelligent chatbots, sentiment analysis tools, and text processing systems to understand your customers.</p>
+                    </div>
+                    <!-- Service Card 4 -->
+                    <div class="glass-effect p-8 rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="inline-block p-4 bg-accent-gold bg-opacity-10 rounded-full mb-4">
+                            <i data-feather="camera" class="h-8 w-8 accent-gold"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-white">Computer Vision</h3>
+                        <p class="text-gray-400">Implement powerful image and video analysis for object detection, facial recognition, and quality control.</p>
+                    </div>
+                    <!-- Service Card 5 -->
+                    <div class="glass-effect p-8 rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="inline-block p-4 bg-accent-gold bg-opacity-10 rounded-full mb-4">
+                            <i data-feather="share-2" class="h-8 w-8 accent-gold"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-white">AI Strategy Consulting</h3>
+                        <p class="text-gray-400">Navigate the AI landscape with expert guidance on strategy, implementation, and integration.</p>
+                    </div>
+                    <!-- Service Card 6 -->
+                    <div class="glass-effect p-8 rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="inline-block p-4 bg-accent-gold bg-opacity-10 rounded-full mb-4">
+                            <i data-feather="cloud" class="h-8 w-8 accent-gold"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-white">Cloud AI Integration</h3>
+                        <p class="text-gray-400">Deploy scalable and robust AI solutions on leading cloud platforms like AWS, Google Cloud, and Azure.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 md:py-32">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white">Our Client Projects</h2>
+                    <p class="text-gray-400 mt-2 max-w-2xl mx-auto">We've successfully delivered impactful AI solutions across various industries.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Project Card 1 -->
+                    <div class="rounded-lg overflow-hidden group">
+                        <img src="https://placehold.co/600x400/1a1a1a/d4af37?text=Fintech+Project" alt="Project 1" class="w-full h-60 object-cover group-hover:scale-105 transition-transform duration-300">
+                        <div class="p-6 bg-gray-900">
+                            <h3 class="text-xl font-bold text-white mb-2">Predictive Analytics for Fintech</h3>
+                            <p class="text-gray-400 text-sm">Developed a machine learning model to predict stock market trends with over 90% accuracy for a leading investment firm.</p>
+                        </div>
+                    </div>
+                    <!-- Project Card 2 -->
+                    <div class="rounded-lg overflow-hidden group">
+                        <img src="https://placehold.co/600x400/1a1a1a/d4af37?text=Healthcare+Project" alt="Project 2" class="w-full h-60 object-cover group-hover:scale-105 transition-transform duration-300">
+                        <div class="p-6 bg-gray-900">
+                            <h3 class="text-xl font-bold text-white mb-2">AI-Powered Medical Imaging</h3>
+                            <p class="text-gray-400 text-sm">Created a computer vision system to detect anomalies in medical scans, assisting doctors in faster and more accurate diagnoses.</p>
+                        </div>
+                    </div>
+                    <!-- Project Card 3 -->
+                    <div class="rounded-lg overflow-hidden group">
+                        <img src="https://placehold.co/600x400/1a1a1a/d4af37?text=Retail+Project" alt="Project 3" class="w-full h-60 object-cover group-hover:scale-105 transition-transform duration-300">
+                        <div class="p-6 bg-gray-900">
+                            <h3 class="text-xl font-bold text-white mb-2">Retail Customer Sentiment Analysis</h3>
+                            <p class="text-gray-400 text-sm">Implemented an NLP solution to analyze customer reviews, providing a major e-commerce brand with actionable product feedback.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 md:py-32 bg-black bg-opacity-20 section-gradient">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white">Get in Touch</h2>
+                    <p class="text-gray-400 mt-2 max-w-2xl mx-auto">Have a project in mind? Let's talk about how we can help you achieve your goals.</p>
+                </div>
+                <div class="max-w-3xl mx-auto">
+                    <form action="#" method="POST" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <input type="text" placeholder="Your Name" class="w-full bg-gray-800 text-white p-3 rounded-lg border border-gray-700 focus:outline-none focus:ring-2 focus:ring-accent-gold">
+                            <input type="email" placeholder="Your Email" class="w-full bg-gray-800 text-white p-3 rounded-lg border border-gray-700 focus:outline-none focus:ring-2 focus:ring-accent-gold">
+                        </div>
+                        <input type="text" placeholder="Subject" class="w-full bg-gray-800 text-white p-3 rounded-lg border border-gray-700 focus:outline-none focus:ring-2 focus:ring-accent-gold">
+                        <textarea placeholder="Your Message" rows="5" class="w-full bg-gray-800 text-white p-3 rounded-lg border border-gray-700 focus:outline-none focus:ring-2 focus:ring-accent-gold"></textarea>
+                        <div class="text-center">
+                            <button type="submit" class="bg-accent-gold text-gray-900 font-bold py-3 px-12 rounded-full hover:bg-opacity-90 transition-all duration-300 text-lg">
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black py-8">
+        <div class="container mx-auto px-6 text-center text-gray-500">
+            <p>&copy; 2024 Zeta AI Labs. All Rights Reserved.</p>
+            <p class="text-sm mt-2">Crafting the Future with Intelligence</p>
+        </div>
+    </footer>
+
+    <script>
+        // Feather Icons Initialization
+        feather.replace();
+
+        // Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Change header style on scroll
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('py-2');
+                header.classList.remove('py-3');
+            } else {
+                header.classList.add('py-3');
+                header.classList.remove('py-2');
+            }
+        });
+    </script>
+</body>
+</html>
